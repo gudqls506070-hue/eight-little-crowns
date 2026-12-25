@@ -13,7 +13,8 @@
 
 ## English
 
-A single-player strategy game: pick one of eight little kingdoms, grow your land and bring down your neighbours' castles. It runs in the browser, in Korean. No ads, no accounts, no data collection by the game.
+A single-player strategy game: pick one of eight little kingdoms, grow your land and bring down your neighbors' castles. It runs in the browser, in English and Korean. No ads, no accounts, no data collection by the game.
+**Play: https://gudqls506070-hue.github.io/eight-little-crowns/en/**
 (GitHub, which hosts this page, logs visitors' IP addresses for security.)
 The art, code and music were made with AI tools.
 
